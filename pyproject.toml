@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "accept-lang-check"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+description = "Check one saved Accept-Language value and show the Basic Filtering and Lookup tags."
+keywords = ["accept-language", "language-tag", "content-negotiation", "rfc9110", "rfc4647", "qvalue"]
+dependencies = []
+
+[project.scripts]
+accept-lang-check = "accept_lang_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/accept-lang-check"
+Repository = "https://github.com/bde-labs/accept-lang-check"
+Issues = "https://github.com/bde-labs/accept-lang-check/issues"
+
+[tool.setuptools]
+packages = ["accept_lang_check"]

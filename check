@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+python3 -B -m unittest discover
+clean=$(python3 -B -m accept_lang_check samples/clean-rfc.txt)
+[ "$clean" = 'verdict pass' ]
+status=0
+bad=$(python3 -B -m accept_lang_check samples/bad-range.txt) || status=$?
+[ "$status" -eq 1 ]
+[ "$bad" = 'finding 1 bad-range underscore-separator "en_US"
+verdict fail' ]

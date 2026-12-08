@@ -1,0 +1,1 @@
+"""Offline Accept-Language checker."""
